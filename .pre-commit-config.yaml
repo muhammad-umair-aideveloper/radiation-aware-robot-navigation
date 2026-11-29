@@ -1,0 +1,47 @@
+default_language_version:
+  python: python
+
+exclude: ^(results/|demo_output/|\.venv/|tmp/|models/|\.mypy_cache/|\.pytest_cache/|\.ruff_cache/)
+
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff-lint
+        entry: python -m ruff check
+        language: system
+        types: [python]
+        exclude: ^(results/|demo_output/|\.venv/|tmp/|models/)
+
+      - id: check-large-files
+        name: check-large-files (max 10MB)
+        entry: python scripts/hooks/check_large_files.py --max-kb 10240
+        language: system
+
+      - id: trailing-whitespace
+        name: check-trailing-whitespace
+        entry: python scripts/hooks/check_trailing_whitespace.py
+        language: system
+        types: [text]
+        exclude: ^(results/|demo_output/|\.venv/|tmp/|models/|.*\.png$|.*\.gif$)
+
+      - id: end-of-file-fixer
+        name: check-end-of-file
+        entry: python scripts/hooks/check_eof.py
+        language: system
+        types: [text]
+        exclude: ^(results/|demo_output/|\.venv/|tmp/|models/|.*\.png$|.*\.gif$)
+
+      - id: number-audit
+        name: number-audit
+        entry: python scripts/audit_numbers.py
+        language: system
+        files: ^(README\.md|EXPERIMENTS\.md|TECHNICAL_REPORT\.md|docs/.*\.md|CONTRIBUTING\.md|LIMITATIONS\.md|REPRODUCTION\.md|REVIEWER_SUMMARY\.md)$
+        pass_filenames: false
+
+      - id: link-check
+        name: link-check
+        entry: python scripts/check_links.py
+        language: system
+        files: \.md$
+        pass_filenames: false

@@ -72,7 +72,7 @@ def plot_learning_curves(
             sub_df = df.iloc[:max_episodes]
             r_roll = sub_df["reward"].rolling(window=window, min_periods=1).mean().to_numpy()
             s_roll = ((sub_df["outcome"] == "goal").astype(float) * 100.0).rolling(window=window, min_periods=1).mean().to_numpy()
-            
+
             # Pad if shorter than max_episodes
             if len(r_roll) < max_episodes:
                 r_pad = np.pad(r_roll, (0, max_episodes - len(r_roll)), mode="edge")

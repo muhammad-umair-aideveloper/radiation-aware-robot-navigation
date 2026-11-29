@@ -78,7 +78,7 @@ def paired_regret_difference(
     resamples: int = BOOTSTRAP_RESAMPLES,
 ) -> dict[str, float]:
     """Paired difference of dose regret per layout: kernel minus omp3 (%).
-    
+
     Positive values mean kernel regret is higher than omp3 (omp3 performs better).
     """
     k_arr = np.asarray(list(kernel_regrets), dtype=np.float64)

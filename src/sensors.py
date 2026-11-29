@@ -19,7 +19,7 @@ def _build_precomputed_rays(
     num_samples: int = 300,
 ) -> Tuple[Tuple[Tuple[int, int, float], ...], ...]:
     """Precompute the sequence of relative grid cell offsets and Euclidean distances for each ray.
-    
+
     Ray 0 points North (dr = -1, dc = 0) with angles progressing clockwise:
       Ray 0: 0.0°   (North)
       Ray 1: 22.5°
@@ -60,7 +60,7 @@ def compute_lidar_distances(
     max_range: float = LIDAR_MAX_RANGE,
 ) -> np.ndarray:
     """Cast 16 planar LiDAR beams and return normalized distances in [0, 1].
-    
+
     If an obstacle or boundary is intersected, the normalized distance (d / max_range)
     is returned; if no obstacle is within max_range, returns 1.0.
     """
@@ -88,12 +88,12 @@ def compute_geiger_readings(
     shape: Tuple[int, int] = (50, 50),
 ) -> np.ndarray:
     """Sample radiation intensity at the robot's cell and its 8 Moore neighbors (3x3).
-    
+
     Order is row-major from top-left to bottom-right:
       (-1, -1), (-1, 0), (-1, 1),
       ( 0, -1), ( 0, 0), ( 0, 1),
       ( 1, -1), ( 1, 0), ( 1, 1)
-      
+
     Any cell outside the grid or inside an obstacle wall reads strictly 0.0.
     """
     r, c = robot_pos
@@ -116,7 +116,7 @@ def compute_goal_features(
     shape: Tuple[int, int] = (50, 50),
 ) -> np.ndarray:
     """Compute relative goal direction and normalized Euclidean distance.
-    
+
     Features (3 numbers):
       - dr / 50.0  (vertical offset normalized)
       - dc / 50.0  (horizontal offset normalized)
@@ -137,7 +137,7 @@ def get_sensor_observation(
     shape: Tuple[int, int] = (50, 50),
 ) -> np.ndarray:
     """Return the complete 28-dimensional egocentric observation vector.
-    
+
     Indices:
       [0:16]  : 16-ray LiDAR distances in [0, 1]
       [16:25] : 3x3 Geiger radiation readings (wall/OOB = 0)

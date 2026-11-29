@@ -52,7 +52,7 @@ def compute_radiation_field(
     sources: Optional[List[Tuple[Tuple[int, int], float]]] = None,
 ) -> np.ndarray:
     """Vectorized calculation of static radiation intensity across the grid.
-    
+
     Formula: I(r, c) = sum_s I0_s / ((r - sr)^2 + (c - sc)^2 + 2.0)
     """
     if sources is None:
@@ -92,7 +92,7 @@ class RadiationEnv:
 
     def is_collision(self, r: int, c: int, dr: int, dc: int) -> bool:
         """Check if moving by (dr, dc) from (r, c) causes a collision.
-        
+
         Collision occurs if:
         1. Target cell (r+dr, c+dc) is outside the grid bounds.
         2. Target cell is a wall.
@@ -115,7 +115,7 @@ class RadiationEnv:
         self, action: int
     ) -> Tuple[Tuple[int, int], float, bool, dict]:
         """Execute action from current state.
-        
+
         Returns:
             (next_state, reward, done, info)
         """

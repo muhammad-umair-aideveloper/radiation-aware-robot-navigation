@@ -81,7 +81,7 @@ class MLP:
 
     def forward(self, x: np.ndarray) -> np.ndarray:
         """Forward pass through the MLP.
-        
+
         Args:
             x: Input array of shape (batch_size, input_dim) or (input_dim,)
         Returns:
@@ -114,7 +114,7 @@ class MLP:
 
     def backward(self, grad_output: np.ndarray) -> Tuple[List[np.ndarray], List[np.ndarray]]:
         """Analytical backpropagation through the network.
-        
+
         Args:
             grad_output: dL/d(out), shape (batch_size, output_dim)
         Returns:
@@ -177,7 +177,7 @@ def compute_huber_loss_and_grad(
     delta: float = 1.0,
 ) -> Tuple[float, np.ndarray]:
     """Compute Huber loss and gradient w.r.t q_pred for selected action indices.
-    
+
     Args:
         q_pred: shape (batch_size, num_actions)
         actions: shape (batch_size,) integer action indices
