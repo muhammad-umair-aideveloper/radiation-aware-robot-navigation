@@ -128,10 +128,12 @@ def generate_goal_pools_and_eval_pairs(
 
 
 def dist_euclidean(a: Tuple[int, int], b: Tuple[int, int]) -> float:
+    """Compute the 2D Euclidean distance between two grid coordinates."""
     return math.hypot(a[0] - b[0], a[1] - b[1])
 
 
 def min_dist_to_set(pt: Tuple[int, int], pt_set: List[Tuple[int, int]]) -> float:
+    """Compute the minimum Euclidean distance from a point to a collection of points."""
     if not pt_set:
         return 1e9
     return min(dist_euclidean(pt, p) for p in pt_set)
