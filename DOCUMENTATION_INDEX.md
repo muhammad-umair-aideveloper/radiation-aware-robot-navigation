@@ -59,5 +59,6 @@ for source data and interpretation rules.
 | [docs/reviewer_faq.md](docs/reviewer_faq.md) | Answers to 18 key reviewer questions grounded in study evidence |
 | [docs/results_integrity.md](docs/results_integrity.md) | Intentional result-manifest update and verification workflow |
 | [docs/performance_baseline.md](docs/performance_baseline.md) | Machine-specific navigation and estimator timing baseline |
+| [LIMITATIONS.md](LIMITATIONS.md) | Consolidated reviewer limitations across six methodological themes |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor guidelines, study workflows, and quality standards |
 | [COVERAGE.md](COVERAGE.md) | Core-module coverage summary |

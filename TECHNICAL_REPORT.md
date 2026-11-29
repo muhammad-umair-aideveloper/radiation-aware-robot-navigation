@@ -291,3 +291,4 @@ rules and preserve the existing negative-result discipline.
 - [Results index](RESULTS_INDEX.md)
 - [Field estimation documentation](docs/field_estimation.md)
 - [Sensor-agent documentation](docs/sensor_agent.md)
+- [Consolidated reviewer limitations](LIMITATIONS.md)

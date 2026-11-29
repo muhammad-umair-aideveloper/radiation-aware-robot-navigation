@@ -17,6 +17,7 @@ A simulation study comparing classical graph search (shortest vs. radiation-awar
 - [Reviewer FAQ](docs/reviewer_faq.md) answers 15 key technical and methodological evaluation questions.
 - [Reviewer glossary](GLOSSARY.md) defines project terms.
 - [Contributor guide](CONTRIBUTING.md) covers commit conventions, quality gates, and study protocols.
+- [Reviewer limitations](LIMITATIONS.md) synthesizes threats to validity across six methodological themes.
 
 ![Radiation Navigation Animation](results/radiation_navigation.gif)
 

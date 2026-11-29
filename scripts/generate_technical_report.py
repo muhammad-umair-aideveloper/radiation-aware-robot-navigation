@@ -398,6 +398,7 @@ def main() -> int:
         "- [Results index](RESULTS_INDEX.md)",
         "- [Field estimation documentation](docs/field_estimation.md)",
         "- [Sensor-agent documentation](docs/sensor_agent.md)",
+        "- [Consolidated reviewer limitations](LIMITATIONS.md)",
     ]
 
     (ROOT / "TECHNICAL_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
