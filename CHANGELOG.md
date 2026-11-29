@@ -4,6 +4,9 @@ Generated from conventional commit subjects.
 
 ## Features
 
+- `da8f89a` feat(cli): add unified CLI entry point for studies, demo, and quality gate
+- `74802e4` feat: add study reproduction guide and corresponding unit tests
+- `c458250` feat: add script to generate reproduction guide for studies S1 through S14
 - `fa48fce` feat(s14): plot paired differences, feature associations, and extreme fields
 - `99c679c` feat(s14): compute exploratory failure analysis statistics and verdicts
 - `86f584d` feat: add simulation result layouts 200 through 219
@@ -102,6 +105,13 @@ Generated from conventional commit subjects.
 
 ## Fixes
 
+- `5f1f232` fix(portability): use explicit UTF-8 in the results index generator
+- `f8a0525` fix(portability): use explicit UTF-8 in the S12 survey scripts
+- `dc075c8` fix(portability): use explicit UTF-8 in the S11 shielding scripts
+- `b03b550` fix(portability): use explicit UTF-8 in the S10 parametric scripts
+- `b1ca57c` fix(portability): use explicit UTF-8 in the S8 and S9 online scripts
+- `b58b24a` fix(portability): use explicit UTF-8 in the S7 estimation scripts
+- `030af04` fix(validation): reject malformed model inputs
 - `b655f24` fix(s14): derive figure annotations from analysis results
 - `869d7f8` fix(s14): correct tied ranks and complete layout analysis table
 - `6dc94dc` fix: remove unused S13 study symbols
@@ -111,6 +121,12 @@ Generated from conventional commit subjects.
 
 ## Documentation
 
+- `d6fd01d` docs(summary): generate one-page reviewer summary from result files
+- `9009f60` docs(limitations): generate consolidated reviewer limitations document
+- `3b4276d` docs(api): generate API reference from core docstrings with ratchet test
+- `ceb7551` docs(contributing): add contributor guide and link from docs index
+- `a3c32c5` docs(report): update S14 analysis with exploratory interpretations and hypothesis
+- `7003213` docs(index): include S14 results and history
 - `4ebaf47` docs(review): add S14 failure-analysis guidance
 - `62ab3ce` docs(s14): document exploratory failure analysis findings
 - `e0d6121` docs: add field estimation documentation and technical report generator script
@@ -186,6 +202,11 @@ Generated from conventional commit subjects.
 
 ## Tests
 
+- `e23c028` test(studies): verify consistency of S1-S14 registry across docs and results
+- `ca1aaab` test(portability): scan sources for absolute paths and implicit encodings
+- `b302066` test(portability): use explicit UTF-8 in the golden and audit tests
+- `319e007` test(determinism): cover seeded simulation outputs
+- `f805b17` test(planners): verify randomized A* optimality
 - `ffe9af7` test(coverage): add core coverage and focused tests
 - `9776aaf` test(docs): add numeric result audit tool
 - `0b012c5` test(core): add golden regression references
@@ -214,6 +235,7 @@ Generated from conventional commit subjects.
 
 ## Continuous Integration
 
+- `2de8336` ci(gate): run the type check in the quality gate
 - `31ce9be` ci(gate): add one-command quality verification
 - `361b937` ci(test): run every test on Python 3.10 to 3.12
 - `9a6f06a` ci: run online study test files in the workflow
@@ -223,6 +245,10 @@ Generated from conventional commit subjects.
 
 ## Build and Tooling
 
+- `25961e7` build(pre-commit): add local git hooks configuration and dev requirement
+- `778f71e` build(typing): add type checker configuration and dev requirement
+- `37afc7b` build(performance): add canonical workload baseline
+- `9056499` build(integrity): verify committed result artifacts
 - `472f1ab` build(lint): enforce core Ruff checks
 - `c1f7eef` build(deps): pin tested dependency versions
 

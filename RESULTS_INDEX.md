@@ -178,6 +178,7 @@
 | results/param_summary.json | src/param_study.py | `python src/param_study.py` |  |
 | results/param_summary.md | src/param_study.py | `python src/param_study.py` |  |
 | results/pareto_dose_vs_length.png | not claimed | `not recorded` |  |
+| results/performance_baseline.json | not claimed | `not recorded` |  |
 | results/q_vs_sarsa.json | not claimed | `not recorded` |  |
 | results/q_vs_sarsa.md | not claimed | `not recorded` |  |
 | results/radiation_navigation.gif | not claimed | `not recorded` |  |
@@ -399,6 +400,7 @@
 - results/optimality_gap.json
 - results/optimality_gap.md
 - results/pareto_dose_vs_length.png
+- results/performance_baseline.json
 - results/q_vs_sarsa.json
 - results/q_vs_sarsa.md
 - results/radiation_navigation.gif
