@@ -12,6 +12,7 @@ A simulation study comparing classical graph search (shortest vs. radiation-awar
 
 ## Where to start
 
+- [Reviewer summary](REVIEWER_SUMMARY.md) provides a 1-page condensed overview of findings and limits.
 - [Reviewer documentation index](DOCUMENTATION_INDEX.md) provides 5-minute and 30-minute reading paths.
 - [Technical report](TECHNICAL_REPORT.md) summarizes methods, studies, limitations, and verification.
 - [Reviewer FAQ](docs/reviewer_faq.md) answers 15 key technical and methodological evaluation questions.

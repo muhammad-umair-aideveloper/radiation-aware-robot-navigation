@@ -5,12 +5,13 @@ protocol sources, and verification artifacts.
 
 ## 5-Minute Path
 
-1. Read [README.md](README.md) for the project overview and headline findings.
-2. Read [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) for the synthesis, limitations,
+1. Read [REVIEWER_SUMMARY.md](REVIEWER_SUMMARY.md) for the 1-page condensed overview of findings and limits.
+2. Read [README.md](README.md) for the project overview and headline findings.
+3. Read [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) for the synthesis, limitations,
    and negative results.
-3. Consult [docs/reviewer_faq.md](docs/reviewer_faq.md) for concise answers to 18 key
+4. Consult [docs/reviewer_faq.md](docs/reviewer_faq.md) for concise answers to 18 key
    technical and methodological evaluation questions.
-4. Use [GLOSSARY.md](GLOSSARY.md) when a term such as oracle or dose regret needs
+5. Use [GLOSSARY.md](GLOSSARY.md) when a term such as oracle or dose regret needs
    a precise meaning.
 
 ## 30-Minute Path
