@@ -121,6 +121,7 @@ Generated from conventional commit subjects.
 
 ## Documentation
 
+- `4b22062` docs(repo): regenerate indexes and changelog for Day 18 session B
 - `d6fd01d` docs(summary): generate one-page reviewer summary from result files
 - `9009f60` docs(limitations): generate consolidated reviewer limitations document
 - `3b4276d` docs(api): generate API reference from core docstrings with ratchet test
@@ -202,6 +203,8 @@ Generated from conventional commit subjects.
 
 ## Tests
 
+- `8cb82db` test(studies): add meta-tests for study registry consistency
+- `81aca58` test(results): add schema and table consistency tests for committed results
 - `e23c028` test(studies): verify consistency of S1-S14 registry across docs and results
 - `ca1aaab` test(portability): scan sources for absolute paths and implicit encodings
 - `b302066` test(portability): use explicit UTF-8 in the golden and audit tests
@@ -245,6 +248,7 @@ Generated from conventional commit subjects.
 
 ## Build and Tooling
 
+- `48d17f1` build(typing): enable explicit package bases and fix core mypy errors
 - `25961e7` build(pre-commit): add local git hooks configuration and dev requirement
 - `778f71e` build(typing): add type checker configuration and dev requirement
 - `37afc7b` build(performance): add canonical workload baseline
