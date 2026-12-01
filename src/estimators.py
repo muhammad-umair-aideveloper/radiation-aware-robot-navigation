@@ -144,7 +144,7 @@ def parametric_sources(
         wt = np.clip(wt, 0.0, None)
         return wt, float(((y - a @ wt) ** 2).sum())
 
-    chosen = []
+    chosen: list[int] = []
     resid = y.copy()
     for _ in range(k):
         corr = np.abs(phi.T @ resid) / np.maximum(norms, 1e-12)
@@ -229,7 +229,7 @@ def parametric_sources_shielded(
         wt = np.clip(wt, 0.0, None)
         return wt, float(((y - a @ wt) ** 2).sum())
 
-    chosen = []
+    chosen: list[int] = []
     resid = y.copy()
     for _ in range(k):
         corr = np.abs(phi.T @ resid) / np.maximum(norms, 1e-12)
