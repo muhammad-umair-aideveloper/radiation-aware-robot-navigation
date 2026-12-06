@@ -41,3 +41,7 @@ demo_output/
 # Agent instructions
 AGENTS.md
 
+.coverage
+coverage.json
+.mypy_cache/
+.ruff_cache/
