@@ -102,12 +102,17 @@ def audit(
     result_numbers = collect_result_numbers(root / "results")
     allowlist = load_allowlist(allowlist_path)
     unmatched: list[tuple[str, int, str]] = []
+    matched_cache: dict[str, bool] = {}
     for path in document_paths:
         text = path.read_text(encoding="utf-8", errors="replace")
         for token, line_number in extract_numbers(text):
-            if token in allowlist:
+            if token in allowlist or token in result_numbers:
                 continue
-            if any(matches_displayed(token, candidate) for candidate in result_numbers):
+            is_match = matched_cache.get(token)
+            if is_match is None:
+                is_match = any(matches_displayed(token, candidate) for candidate in result_numbers)
+                matched_cache[token] = is_match
+            if is_match:
                 continue
             unmatched.append((str(path.relative_to(root)), line_number, token))
     return unmatched
