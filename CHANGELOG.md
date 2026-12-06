@@ -121,6 +121,7 @@ Generated from conventional commit subjects.
 
 ## Documentation
 
+- `d8b3eca` docs(repo): regenerate changelog for Day 19
 - `4b22062` docs(repo): regenerate indexes and changelog for Day 18 session B
 - `d6fd01d` docs(summary): generate one-page reviewer summary from result files
 - `9009f60` docs(limitations): generate consolidated reviewer limitations document
@@ -262,6 +263,8 @@ Generated from conventional commit subjects.
 
 ## Chores
 
+- `8fd57e8` chore(git): untrack coverage artifacts and ignore tool caches
+- `48f6018` chore: update test coverage report and data files
 - `33e3b2e` chore: ignore tmp folder
 - `f69197f` chore: add dqn shaped lambda 2.5 seed 2 sensor run log
 - `5747456` chore: add citation metadata
@@ -272,6 +275,7 @@ Generated from conventional commit subjects.
 
 ## Other
 
+- `b07bf52` perf(audit): speed up number audit via exact-set check and token cache
 - `392684e` Fix S13 lint formatting
 - `97e6375` Refresh reviewer documentation indexes
 - `7ea74db` Document project design decisions
